@@ -2617,6 +2617,7 @@
 
 ## others 
 
+- [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
 - [joshpuckett/allo](https://github.com/joshpuckett/allo) - Allo is your friendly neighborhood typeface, free and open source
 - [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) - KernelSU Module
 - [kkshinkai/kagami-md](https://github.com/kkshinkai/kagami-md) - A block-based, live-preview Markdown editor component for the web.
